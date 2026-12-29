@@ -1,0 +1,7 @@
+**Project Reflection**
+
+Once I linked the Shipments fact table to People, Products, Locations, and Calendar, the data model came together. It created a clear structure and reduced unnecessary data duplication.
+
+This allowed me to analyze sales, costs, and shipments from different perspectives. Power Query calculated columns and PivotTables helped generate reliable KPIs and make the analysis more efficient.
+
+The best part was being able to exclude cancelled orders and compare products, salespersons, regions, and time periods side by side.
