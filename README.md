@@ -4,6 +4,8 @@ An interactive sales dashboard built in Excel with Power Query and a Power Pivot
 
 ![Overview page](screenshots/1-overview.png)
 
+The finished workbook has five sheets, 19 pivot tables and 26 charts, with year and category slicers shared across the dashboard pages.
+
 This is the final project of a data-analysis course. The workbook started from the course's starter file and the course-provided sample data set; the data model, the pivot tables, the charts and the dashboard pages are what I built on top of it. The screenshots carry the course's branding for that reason.
 
 ## Data model
